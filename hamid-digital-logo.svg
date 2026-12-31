@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#3B0764" flood-opacity=".22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <circle cx="540" cy="430" r="300" fill="#FFFFFF"/>
+    <circle cx="540" cy="430" r="270" fill="#FBF7FF"/>
+
+    <path d="M318 430 C318 280 402 190 540 190 C678 190 762 280 762 430 C762 580 678 670 540 670 C402 670 318 580 318 430Z"
+          fill="url(#purple)"/>
+    <path d="M540 190 C678 190 762 280 762 430 C762 580 678 670 540 670Z"
+          fill="url(#pink)" opacity=".88"/>
+
+    <path d="M374 300 H440 V396 H502 V300 H568 V560 H502 V456 H440 V560 H374Z"
+          fill="#FFFFFF"/>
+    <path d="M566 300 H648 C710 300 752 342 752 404 V456 C752 518 710 560 648 560 H566Z"
+          fill="#FFFFFF"/>
+    <path d="M632 360 H646 C676 360 696 380 696 410 V450 C696 480 676 500 646 500 H632Z"
+          fill="#A855F7"/>
+
+    <circle cx="540" cy="430" r="17" fill="#FDF4FF"/>
+  </g>
+
+  <text x="540" y="790" text-anchor="middle"
+        fill="#25133A"
+        font-family="DejaVu Sans, sans-serif"
+        font-size="104" font-weight="800">حمید دیجیتال</text>
+  <text x="540" y="864" text-anchor="middle"
+        fill="#9D3AD5"
+        font-family="DejaVu Sans, sans-serif"
+        font-size="30" font-weight="700" letter-spacing="9">HAMID DIGITAL</text>
+
+  <rect x="386" y="910" rx="5" width="308" height="8" fill="url(#purple)" opacity=".28"/>
+</svg>
